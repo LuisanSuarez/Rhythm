@@ -1,0 +1,95 @@
+header h1 {
+  min-width: 0;
+}
+.plan-title {
+  max-width: 100%;
+  font: inherit;
+  letter-spacing: inherit;
+  justify-content: start;
+  height: 36px;
+}
+.plan-title span,
+.choose-plan strong {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.plan-title svg {
+  flex: none;
+  color: var(--muted);
+}
+.plan-title:hover svg,
+.plan-title:hover,
+.plan-check {
+  color: var(--brand);
+}
+.totals-button {
+  flex: none;
+}
+.plans {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 45dvh;
+  overflow: auto;
+}
+.plan-item {
+  display: flex;
+  align-items: center;
+  padding: 5px 7px;
+  border-radius: 11px;
+  border: 1px solid var(--line);
+}
+.plan-item.selected {
+  border-color: #ffbb544d;
+  background: #ffbb5410;
+}
+.plan-item:hover {
+  background: var(--hover);
+}
+.plan-item .tool svg {
+  width: 16px;
+  height: 16px;
+}
+.choose-plan {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  padding: 6px 4px;
+  text-align: left;
+}
+.choose-plan > span:last-child {
+  min-width: 0;
+}
+.choose-plan strong {
+  font-size: 14px;
+  font-weight: 580;
+}
+.choose-plan small {
+  display: block;
+  font-size: 12px;
+  margin-top: 3px;
+}
+.plan-check {
+  display: grid;
+  place-items: center;
+  width: 19px;
+  flex: none;
+}
+.plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.plan-actions button {
+  flex: auto;
+}
+.plan-question {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 390px) {
+  header .primary span {
+    display: none;
+  }
+}
