@@ -1,5 +1,7 @@
 # Rhythm
 
+[Open Rhythm in your browser](https://luisansuarez.github.io/Rhythm/)
+
 Rhythm is a weekly planner for macOS and the web. Sketch a repeating week without picking dates. Save different versions for different routines.
 
 ![A sample studio week in Rhythm with writing, production, outdoors, community and learning activities](docs/studio-week.png)
@@ -27,6 +29,8 @@ npm run dev
 ```
 
 Open the local URL printed by Vite. Use `npm run build` to create a production build in `dist/`.
+
+GitHub Pages serves the static files. Pushing to `main` rebuilds the site. The deployment workflow only publishes `dist/`.
 
 ## Plan a week
 

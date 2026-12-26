@@ -20,7 +20,7 @@ export function Navbar({
   return (
     <nav className="topbar" aria-label="Rhythm controls">
       <div className="brand">
-        <img src="/rhythm.svg" alt="" />
+        <img src="./rhythm.svg" alt="" />
         Rhythm
       </div>
       <div className="calendars">

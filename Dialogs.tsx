@@ -542,7 +542,7 @@ export function Settings({
       <div className="theme-row row">
         <span className="amber-dusk" aria-hidden="true" />
         Amber Dusk
-        <a className="push" download="amber-dusk.css" href="/amber-dusk.css">
+        <a className="push" download="amber-dusk.css" href="./amber-dusk.css">
           <Download size={15} /> Save theme
         </a>
       </div>
