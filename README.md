@@ -15,7 +15,7 @@ bash Mac/build.sh
 open Mac/Build/Rhythm.app
 ```
 
-The native app uses SwiftUI and AppKit. It runs offline without a web server.
+The native app uses SwiftUI and AppKit. It runs offline without a web server. See the [Mac guide](Mac/README.md) for shortcuts and backups.
 
 ## Run the web app
 
